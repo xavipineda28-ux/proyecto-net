@@ -1,0 +1,6 @@
+@Starbucks.Api_HostAddress = http://localhost:5100
+
+GET {{ Starbucks.api_HostAddress }}/weatherforecast/
+Accept: application/json
+
+###

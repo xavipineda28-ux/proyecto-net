@@ -1,0 +1,15 @@
+C:\starbucks\src\Starbuck.Application.Persistence\bin\Debug\net7.0\Starbuck.Application.Persistence.deps.json
+C:\starbucks\src\Starbuck.Application.Persistence\bin\Debug\net7.0\Starbuck.Application.Persistence.dll
+C:\starbucks\src\Starbuck.Application.Persistence\bin\Debug\net7.0\Starbuck.Application.Persistence.pdb
+C:\starbucks\src\Starbuck.Application.Persistence\bin\Debug\net7.0\Starbuck.Domain.dll
+C:\starbucks\src\Starbuck.Application.Persistence\bin\Debug\net7.0\Starbuck.Domain.pdb
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.csproj.AssemblyReference.cache
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.AssemblyInfoInputs.cache
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.AssemblyInfo.cs
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.csproj.CoreCompileInputs.cache
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.csproj.CopyComplete
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.dll
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\refint\Starbuck.Application.Persistence.dll
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\Starbuck.Application.Persistence.pdb
+C:\starbucks\src\Starbuck.Application.Persistence\obj\Debug\net7.0\ref\Starbuck.Application.Persistence.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "S5Wwn+Pjgrjk40a22ANg3r5fatHP1qTwnSrHbInNCDs=",
+  "Source": "Starbucks.Api",
+  "BasePath": "_content/Starbucks.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
